@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-area {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+  }
+  #invoice-sheet {
+    box-shadow: none !important;
+    max-width: 100% !important;
+  }
+}
